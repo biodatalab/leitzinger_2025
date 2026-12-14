@@ -1,0 +1,16 @@
+[project]
+name = "python"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "imbalanced-learn>=0.14.2",
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pyjanitor>=0.32.86",
+    "scikit-learn>=1.7,<1.10",
+    "seaborn>=0.13.2",
+    "xgboost>=3.4.1",
+]
